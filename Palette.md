@@ -1,58 +1,58 @@
-
-
-@include palette-set('primary', color('sea-green'));
-@include palette-set('menu', color('white'));
-@include palette-set('selected', color('white'));
-@include palette-set('settings', color('slate-blue'));
-@include palette-set('background', color('navy-taupe'));
-@include palette-set('text', color('white'));
-@include palette-set('text-dark', color('charcoal'));
-@include palette-set('tex-muted', color('cyber-grape'));
-@include palette-set('link', color('neon-coral'));
-@include palette-set('light-background', color('cyber-grape'));
-@include palette-set('dark-background', color('rich-black'));
-@include palette-set('modal-main-panel', color('cyber-grape'));
-@include palette-set('modal-overlay', color('rich-black'));
-@include palette-set('info', color('sea-green'));
-@include palette-set('warning', color('mustard'));
-@include palette-set('error', color('neon-coral'));
-@include palette-set('headings', color('white'));
-@include palette-set('menu-headings', color('charcoal'));
-@include palette-set('divider', color('platinum--dark'));
-@include palette-set('node-base', color('neon-coral'));
-@include palette-set('node-dark', color('neon-coral--dark'));
-@include palette-set('node-alt-1', color('purple-pizazz'));
-@include palette-set('node-alt-1--dark', color('purple-pizazz--dark'));
-@include palette-set('node-alt-2', color('paradise-pink'));
-@include palette-set('node-alt-2--dark', color('paradise-pink--dark'));
-@include palette-set('node-alt-3', color('barbie-pink'));
-@include palette-set('node-alt-3--dark', color('barbie-pink--dark'));
-@include palette-set('node-alt-4', color('tomato'));
-@include palette-set('node-alt-4--dark', color('tomato--dark'));
-@include palette-set('node-alt-5', color('neon-carrot'));
-@include palette-set('node-alt-5--dark', color('neon-carrot--dark'));
-@include palette-set('node-alt-6', color('mustard'));
-@include palette-set('node-alt-6--dark', color('mustard--dark'));
-@include palette-set('node-alt-7', color('kiwi'));
-@include palette-set('node-alt-7--dark', color('kiwi--dark'));
-@include palette-set('node-alt-8', color('sea-serpent'));
-@include palette-set('node-alt-8--dark', color('sea-serpent--dark'));
-@include palette-set('node-alt-9', color('cerulean-blue'));
-@include palette-set('node-alt-9--dark', color('cerulean-blue--dark'));
-@include palette-set('edge-base', color('mustard'));
-@include palette-set('edge-dark', color('mustard--dark'));
-@include palette-set('edge-alt-1', color('purple-pizazz'));
-@include palette-set('edge-alt-2', color('neon-coral'));
-@include palette-set('edge-alt-3', color('kiwi'));
-@include palette-set('edge-alt-4', color('paradise-pink'));
-@include palette-set('edge-alt-5', color('tomato'));
-@include palette-set('edge-alt-6', color('sea-serpent'));
-@include palette-set('edge-alt-7', color('barbie-pink'));
-@include palette-set('edge-alt-8', color('neon-coral'));
-@include palette-set('edge-alt-9', color('cerulean-blue'));
-@include palette-set('ring', color('cyber-grape'));
-@include palette-set('graph-tooltip', color('charcoal'));
-@include palette-set('graph-data-1', color('sea-green'));
-@include palette-set('graph-data-2', color('slate-blue'));
-@include palette-set('graph-data-3', color('neon-carrot'));
-@include palette-set('graph-data-4', color('sea-serpent'));
+|Name        | Reference |
+|------------|-----------------|
+| primary | sea-green |
+| menu | white |
+| selected | white |
+| settings | slate-blue |
+| background | navy-taupe |
+| text | white |
+| text-dark | charcoal |
+| tex-muted | cyber-grape |
+| link | neon-coral |
+| light-background | cyber-grape |
+| dark-background | rich-black |
+| modal-main-panel | cyber-grape |
+| modal-overlay | rich-black |
+| info | sea-green |
+| warning | mustard |
+| error | neon-coral |
+| headings | white |
+| menu-headings | charcoal |
+| divider | platinum--dark |
+| node-base | neon-coral |
+| node-dark | neon-coral--dark |
+| node-alt-1 | purple-pizazz |
+| node-alt-1--dark | purple-pizazz--dark |
+| node-alt-2 | paradise-pink |
+| node-alt-2--dark | paradise-pink--dark |
+| node-alt-3 | barbie-pink |
+| node-alt-3--dark | barbie-pink--dark |
+| node-alt-4 | tomato |
+| node-alt-4--dark | tomato--dark |
+| node-alt-5 | neon-carrot |
+| node-alt-5--dark | neon-carrot--dark |
+| node-alt-6 | mustard |
+| node-alt-6--dark | mustard--dark |
+| node-alt-7 | kiwi |
+| node-alt-7--dark | kiwi--dark |
+| node-alt-8 | sea-serpent |
+| node-alt-8--dark | sea-serpent--dark |
+| node-alt-9 | cerulean-blue |
+| node-alt-9--dark | cerulean-blue--dark |
+| edge-base | mustard |
+| edge-dark | mustard--dark |
+| edge-alt-1 | purple-pizazz |
+| edge-alt-2 | neon-coral |
+| edge-alt-3 | kiwi |
+| edge-alt-4 | paradise-pink |
+| edge-alt-5 | tomato |
+| edge-alt-6 | sea-serpent |
+| edge-alt-7 | barbie-pink |
+| edge-alt-8 | neon-coral |
+| edge-alt-9 | cerulean-blue |
+| ring | cyber-grape |
+| graph-tooltip | charcoal |
+| graph-data-1 | sea-green |
+| graph-data-2 | slate-blue |
+| graph-data-3 | neon-carrot |
+| graph-data-4 | sea-serpent |
