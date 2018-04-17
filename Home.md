@@ -1,2 +1,2 @@
-[[Colors|Colors]]
-[[Palette|Palette]]
+- [[Colors|Colors]]
+- [[Palette|Palette]]
