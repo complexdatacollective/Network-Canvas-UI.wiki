@@ -1,1 +1,2 @@
-Welcome to the Network-Canvas-UI wiki!
+[[Colors|Colors]]
+[[Palette|Palette]]
