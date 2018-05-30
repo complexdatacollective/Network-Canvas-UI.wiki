@@ -1,2 +1,3 @@
 - [[Colors|Colors]]
 - [[Palette|Palette]]
+- [[Typography|Typography]]
